@@ -15,7 +15,7 @@ export const Header: React.FC = () => {
                     <Button variant="ghost" size="sm" onClick={toggleTheme} icon={theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}>
                         {theme === 'dark' ? 'Light Mode' : 'Dark Mode'}
                     </Button>
-                    <Button variant="ghost" size="sm" icon={<Github size={18} />}>
+                    <Button variant="ghost" size="sm" icon={<Github size={18} />} onClick={() => window.open('https://github.com/kshamesh/solid-react-demo', '_blank')}>
                         Repository
                     </Button>
                 </div>
