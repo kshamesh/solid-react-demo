@@ -1,0 +1,24 @@
+.code-viewer {
+    background-color: var(--bg-input);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-subtle);
+}
+
+.code-viewer__header {
+    padding: var(--space-sm) var(--space-md);
+    background-color: var(--bg-panel);
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 0.8rem;
+    font-family: var(--font-mono);
+    color: var(--text-secondary);
+}
+
+.code-viewer__content {
+    padding: var(--space-md);
+    overflow-x: auto;
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--text-primary);
+}

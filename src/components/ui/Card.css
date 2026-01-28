@@ -1,0 +1,29 @@
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card__header {
+    margin-bottom: var(--space-md);
+}
+
+.card__title {
+    margin-bottom: 0px;
+    font-size: 1.125rem;
+}
+
+.card__description {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin-top: var(--space-xs);
+}
+
+.card__content {
+    flex: 1;
+}
+
+.card__footer {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--border-subtle);
+}
